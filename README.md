@@ -4,14 +4,13 @@ A website for **Syam Kumar's** mission to become the first person without a leg 
 
 ## 🌐 Live Site
 
-[View the live site →](https://YOUR_USERNAME.github.io/let-him-fly/)
+[View the live site →](https://arjun-ms.github.io/let-him-fly/)
 
-> Replace `YOUR_USERNAME` with your actual GitHub username after deploying.
 
 ## 📁 Project Structure
 
 ```
-├── index.html          # Main landing page
+├── index.html          # Main landing p
 ├── fund.html           # Donation/fundraiser page
 ├── css/
 │   └── style.css       # All styles

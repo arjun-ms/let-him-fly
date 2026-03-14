@@ -1,0 +1,13 @@
+# Raw/large source files
+assets-drive/
+*.DNG
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+*.swp
+*.swo
